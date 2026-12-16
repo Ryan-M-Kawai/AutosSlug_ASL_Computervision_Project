@@ -22,7 +22,7 @@ from mediapipe.tasks.python import vision
 from Features import create_landmarker, get_features, HAND_CONNECTIONS
 from Classifier import ASLClassifier
 from helper_functions import draw_landmarks
-from Visualization import render_panel
+from visualization import render_panel
 CHECKPOINT_PATH = os.path.join(os.path.dirname(__file__), "asl_model.pth")
 
 

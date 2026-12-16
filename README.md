@@ -1,5 +1,5 @@
 # Auto Slug ASL Translator
-![Alt Text](ASL_Demo.gif)
+![Alt Text](Visualization.gif)
 ## On Boarding
 ### Downloading Requirements
 (Windows)
