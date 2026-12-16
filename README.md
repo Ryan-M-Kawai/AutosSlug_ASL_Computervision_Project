@@ -1,4 +1,5 @@
 # Auto Slug ASL Translator
+
 ![Alt Text](Visualization.gif)
 
 ## On Boarding
